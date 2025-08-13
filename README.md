@@ -1,0 +1,12 @@
+# LanguageKonnect Backend (Staging)
+- Express API for Stripe Checkout, Contest uploads, Referral tickets
+- Env:
+  - PORT
+  - FRONTEND_URL
+  - STRIPE_SECRET_KEY (test key)
+  - PRICE_AMOUNT_USD (default 19)
+- Endpoints:
+  - POST /create-checkout-session
+  - POST /contest/entry (multipart: video, username)
+  - GET /contest/leaderboard?sort=votes|recent|rating
+  - POST /raffle-entry { referralId }
